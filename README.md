@@ -6,7 +6,9 @@ Not related to Raven B3/B4 in any way.
 ## Community
 
 Youtube Channel (not official):
-youtube.com/@mrpotatheado
+youtube.com/@mrpotatoheado
+
+For bug reports: potatoheadmr43@gmail.com
 
 Official Discord of RavenB++:
 [https://discord.gg/UqJ8ngteud](https://discord.gg/UqJ8ngteud)
@@ -35,7 +37,7 @@ Alternatively, this [YouTube tutorial](https://www.youtube.com/watch?v=CuV4GfLDu
 
 ## Download
 
-[Latest](https://github.com/K-ov/Raven/releases/download/v1.0.0/1.8.9.BetterKeystrokes.V-1.2.jar)
+[Latest](https://github.com/potatoheadmr43-a11y/Raven-modified)
 
 ---
 
